@@ -1,4 +1,4 @@
-# sprint7-final-project-juandavid
+# Análisis ConnectaTel
 
 El objetivo de este proyecto fue explorar, limpiar y analizar las bases de datos de una empresa llamada ConnectaTel, para construir una visión clara, confiable y accionable sobre el comportamiento de uso de sus clientes y cómo varía entre diferentes grupos de usuarios.
 
